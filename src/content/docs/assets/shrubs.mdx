@@ -1,0 +1,272 @@
+---
+title: Shrubs
+description: Every shrub species in the game, at each size, in each season and in each flower colour.
+sidebar:
+  order: 2
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Shrubs are built procedurally in code by the same generator as the [trees](../trees/): many stems
+grow from the foot, and the leaves and flower heads are drawn in the shader. There are no modelled
+meshes. Every species comes in three sizes: **sapling**, **young** and **mature**. The pictures show
+them from left to right, from the game's camera angle. Choosing a season on one shrub switches every
+shrub on the page.
+
+Shrubs range from knee-high to taller than a person, so each species is pictured at its own scale:
+the sizes of one species are to scale with each other, and the table gives the heights.
+
+Each flower head opens on its own day inside the species' bloom time, stays open for a while, then
+fades and drops, so a shrub comes into flower and goes over gradually. Where a species blooms in
+spring or summer, that season's picture shows it in flower. The player picks the flower colour when
+planting; the last picture shows the mature shrub in each colour at the height of its bloom.
+
+Prices are in Trin, the game's currency.
+
+## Boxwood
+
+A dense, clipped ball of tiny glossy leaves on short woody stems. Evergreen and flowerless, so it looks much the same all year, and carries a cap of snow in winter.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.25–0.35 m | 0.4–0.5 m | 0.6–0.8 m |
+| Price | 30 | 70 | 150 |
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Boxwood sapling, young and mature shrub in spring](../../../assets/shrubs/boxwood_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Boxwood sapling, young and mature shrub in summer](../../../assets/shrubs/boxwood_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Boxwood sapling, young and mature shrub in autumn](../../../assets/shrubs/boxwood_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Boxwood sapling, young and mature shrub in winter](../../../assets/shrubs/boxwood_winter.png)
+</TabItem>
+</Tabs>
+
+## Hydrangea
+
+A rounded shrub of upright stems with large, toothed oval leaves. Its big round mopheads open in midsummer and last into autumn; then they dry to beige and stay on the bare stems through the winter.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.35–0.45 m | 0.6–0.75 m | 1.0–1.3 m |
+| Price | 40 | 100 | 220 |
+
+**Blooms:** midsummer to mid-autumn. **Colours:** White, Pink, Blue.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Hydrangea sapling, young and mature shrub in spring](../../../assets/shrubs/hydrangea_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Hydrangea sapling, young and mature shrub in summer](../../../assets/shrubs/hydrangea_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Hydrangea sapling, young and mature shrub in autumn](../../../assets/shrubs/hydrangea_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Hydrangea sapling, young and mature shrub in winter](../../../assets/shrubs/hydrangea_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature hydrangea in flower, in each colour from left to right: White, Pink, Blue](../../../assets/shrubs/hydrangea_colours.png)
+
+## Azalea
+
+An open, twiggy shrub with small oval leaves that come out late. Round trusses of funnel-shaped flowers cover it in late spring, and the leaves turn red-orange in autumn before they fall.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.3–0.4 m | 0.6–0.8 m | 1.0–1.3 m |
+| Price | 40 | 110 | 250 |
+
+**Blooms:** late spring. **Colours:** Orange, Yellow, Pink, White.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Azalea sapling, young and mature shrub in spring](../../../assets/shrubs/azalea_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Azalea sapling, young and mature shrub in summer](../../../assets/shrubs/azalea_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Azalea sapling, young and mature shrub in autumn](../../../assets/shrubs/azalea_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Azalea sapling, young and mature shrub in winter](../../../assets/shrubs/azalea_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature azalea in flower, in each colour from left to right: Orange, Yellow, Pink, White](../../../assets/shrubs/azalea_colours.png)
+
+## Rhododendron
+
+A dense dome of long, leathery evergreen leaves. Big round trusses of flowers open at the branch tips in late spring. In hard frost the leaves droop and curl.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.3–0.45 m | 0.8–1.0 m | 1.4–1.8 m |
+| Price | 60 | 160 | 350 |
+
+**Blooms:** late spring. **Colours:** Pink, Violet, White, Red.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Rhododendron sapling, young and mature shrub in spring](../../../assets/shrubs/rhododendron_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Rhododendron sapling, young and mature shrub in summer](../../../assets/shrubs/rhododendron_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Rhododendron sapling, young and mature shrub in autumn](../../../assets/shrubs/rhododendron_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Rhododendron sapling, young and mature shrub in winter](../../../assets/shrubs/rhododendron_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature rhododendron in flower, in each colour from left to right: Pink, Violet, White, Red](../../../assets/shrubs/rhododendron_colours.png)
+
+## Scotch rose
+
+A low, dense rose (*Rosa pimpinellifolia*) with fine pinnate leaves. Masses of small double flowers open at midsummer, dark hips follow in autumn, and it stands bare in winter.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.25–0.35 m | 0.5–0.65 m | 0.9–1.2 m |
+| Price | 30 | 80 | 180 |
+
+**Blooms:** midsummer. **Colours:** White, Pink.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Scotch rose sapling, young and mature shrub in spring](../../../assets/shrubs/scotch_rose_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Scotch rose sapling, young and mature shrub in summer](../../../assets/shrubs/scotch_rose_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Scotch rose sapling, young and mature shrub in autumn](../../../assets/shrubs/scotch_rose_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Scotch rose sapling, young and mature shrub in winter](../../../assets/shrubs/scotch_rose_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature Scotch rose in flower, in each colour from left to right: White, Pink](../../../assets/shrubs/scotch_rose_colours.png)
+
+## Rugosa rose
+
+An upright, thorny rose (*Rosa rugosa*) with wrinkled pinnate leaves. Large single flowers open all through the summer, red hips hang on from late summer into winter, and the leaves turn yellow in autumn.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.3–0.4 m | 0.6–0.8 m | 1.2–1.5 m |
+| Price | 30 | 80 | 180 |
+
+**Blooms:** all summer. **Colours:** Magenta, Pink, White.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Rugosa rose sapling, young and mature shrub in spring](../../../assets/shrubs/rugosa_rose_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Rugosa rose sapling, young and mature shrub in summer](../../../assets/shrubs/rugosa_rose_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Rugosa rose sapling, young and mature shrub in autumn](../../../assets/shrubs/rugosa_rose_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Rugosa rose sapling, young and mature shrub in winter](../../../assets/shrubs/rugosa_rose_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature rugosa rose in flower, in each colour from left to right: Magenta, Pink, White](../../../assets/shrubs/rugosa_rose_colours.png)
+
+## Mock orange
+
+A tall shrub of arching stems with pointed oval leaves. Four-petalled flowers cover it in early summer, and the leaves turn pale yellow in autumn.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.35–0.5 m | 1.0–1.3 m | 2.0–2.5 m |
+| Price | 40 | 110 | 260 |
+
+**Blooms:** early summer. **Colours:** White, Cream.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Mock orange sapling, young and mature shrub in spring](../../../assets/shrubs/mock_orange_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Mock orange sapling, young and mature shrub in summer](../../../assets/shrubs/mock_orange_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Mock orange sapling, young and mature shrub in autumn](../../../assets/shrubs/mock_orange_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Mock orange sapling, young and mature shrub in winter](../../../assets/shrubs/mock_orange_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature mock orange in flower, in each colour from left to right: White, Cream](../../../assets/shrubs/mock_orange_colours.png)
+
+## Lilac
+
+Several tall, upright stems with a broad top and heart-shaped leaves. Cone-shaped panicles of flowers open from late spring into early summer, and a few dried heads stay on. The leaves fall while they are still greenish.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.35–0.5 m | 1.2–1.5 m | 2.5–3.0 m |
+| Price | 40 | 120 | 300 |
+
+**Blooms:** late spring to early summer. **Colours:** Lilac, White, Dark purple.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Lilac sapling, young and mature shrub in spring](../../../assets/shrubs/lilac_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Lilac sapling, young and mature shrub in summer](../../../assets/shrubs/lilac_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Lilac sapling, young and mature shrub in autumn](../../../assets/shrubs/lilac_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Lilac sapling, young and mature shrub in winter](../../../assets/shrubs/lilac_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature lilac in flower, in each colour from left to right: Lilac, White, Dark purple](../../../assets/shrubs/lilac_colours.png)
+
+## Magnolia
+
+A small tree-like shrub of several smooth grey stems. Large cup-shaped flowers open on the bare branches in early spring, before the big oval leaves come out. The leaves turn yellow-brown in autumn.
+
+| | Sapling | Young | Mature |
+| --- | --- | --- | --- |
+| Height | 0.4–0.5 m | 1.2–1.5 m | 2.5–3.0 m |
+| Price | 80 | 220 | 500 |
+
+**Blooms:** early spring, before the leaves. **Colours:** White, Pink.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Magnolia sapling, young and mature shrub in spring](../../../assets/shrubs/magnolia_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Magnolia sapling, young and mature shrub in summer](../../../assets/shrubs/magnolia_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Magnolia sapling, young and mature shrub in autumn](../../../assets/shrubs/magnolia_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Magnolia sapling, young and mature shrub in winter](../../../assets/shrubs/magnolia_winter.png)
+</TabItem>
+</Tabs>
+
+![Mature magnolia in flower, in each colour from left to right: White, Pink](../../../assets/shrubs/magnolia_colours.png)
