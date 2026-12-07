@@ -61,4 +61,6 @@ with a manual playtest. This page lists the milestones in broad strokes.
 | **M26** Grass | 12 Nov | Real grass blades and a procedural ground surface. |
 | **M27** Ground brush | 12 Nov | A soft brush for painting gravel, paths, flagstones, soil and sand. |
 | **M28** Ground covering | 12 Nov | Painting vegetation such as grass, hay, dwarf shrubs and moss, with a choice of height. |
-| **M29** Procedural trees | *in progress* | Trees built in code: spruce, pine, birch, maple, willow, rowan, aspen and more. |
+| **M29** Procedural trees | 6 Dec | Trees built in code: spruce, pine, birch, maple, willow, rowan, aspen, apple tree and oak, in three sizes, through the seasons. |
+| **M30** Shrubs | 7 Dec | Shrubs built in code: lilac, mock orange, magnolia, rhododendron, azalea, hydrangea, boxwood and two roses, planted in the flower colour you pick. |
+| **M31** Perennials & bulbs | *playtest pending* | Flower beds built in code: eight perennials and five bulbs, planted with a size, colour and layout, each with its own year. |

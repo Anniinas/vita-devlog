@@ -1,0 +1,446 @@
+---
+title: Flowers
+description: Every perennial and bulb in the game, at each size, in each season, in each colour and in each layout.
+sidebar:
+  order: 3
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Perennials and bulbs are built procedurally in code by the same leaf and flower shaders as the
+[trees](../trees/) and [shrubs](../shrubs/). There are no modelled meshes. One tile is a small bed:
+several plants of one species on a low mound of soil and mulch. Every species comes in three sizes,
+**small**, **medium** and **full**, which is how full the bed is. A young perennial bed has fewer
+and smaller plants; a bulb bed has fewer plants, but they are full height. The pictures show the
+three sizes from left to right, from the game's camera angle. Choosing a season on one bed switches
+every bed on the page.
+
+Each species has its own year. Bulbs come up first in spring and are gone by early summer, leaving
+bare soil. Perennials come up in spring, each clump on its own day, flower in their own time, turn
+their autumn colours and die back, so in winter a bed is mostly a mound of soil. Where a species
+flowers in a season, that season's picture shows it in flower.
+
+The player picks a **colour** and a **layout** when planting. The layouts are **Natural** (an
+uneven scatter), **Rows**, **Staggered** (every other row shifted), **Ring** and **Border** (one or
+two rows along the front edge, so a line of tiles makes an edging). A bed of one or two plants is
+always natural. Further pictures show the full bed in each colour and in each layout, from left to
+right in that order, at the height of its bloom.
+
+Beds need water like potted plants, but not while they rest: a bulb out of its season and every bed
+in winter don't dry out. A bed adds its decor to the yard all year, also while bare. Each species is
+pictured at its own scale; the table gives the heights with the flowers. Prices are in Trin, the
+game's currency.
+
+## Perennials
+
+### Carpathian bellflower
+
+A low cushion of small heart-shaped leaves covered in upturned, open bells through the summer. It dies back in autumn.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 3 | 5 | 7 |
+| Height | 6–13 cm | 8–17 cm | 10–20 cm |
+| Price | 25 | 60 | 140 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** early summer to early autumn. **Colours:** Blue, White.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Carpathian bellflower: small, medium and full bed in spring](../../../assets/perennials/bellflower_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Carpathian bellflower: small, medium and full bed in summer](../../../assets/perennials/bellflower_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Carpathian bellflower: small, medium and full bed in autumn](../../../assets/perennials/bellflower_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Carpathian bellflower: small, medium and full bed in winter](../../../assets/perennials/bellflower_winter.png)
+</TabItem>
+</Tabs>
+
+![Full Carpathian bellflower bed in each colour from left to right: Blue, White](../../../assets/perennials/bellflower_colours.png)
+
+![Full Carpathian bellflower bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/bellflower_layouts.png)
+
+### Cranesbill
+
+A mound of deeply cut, hand-shaped leaves with saucer flowers. Its leaves turn red-orange in autumn before it dies back.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 2 | 3 | 4 |
+| Height | 15–24 cm | 20–32 cm | 25–40 cm |
+| Price | 30 | 80 | 180 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** late spring to late summer. **Colours:** Violet-blue, Pink, Magenta, White.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Cranesbill: small, medium and full bed in spring](../../../assets/perennials/cranesbill_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Cranesbill: small, medium and full bed in summer](../../../assets/perennials/cranesbill_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Cranesbill: small, medium and full bed in autumn](../../../assets/perennials/cranesbill_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Cranesbill: small, medium and full bed in winter](../../../assets/perennials/cranesbill_winter.png)
+</TabItem>
+</Tabs>
+
+![Full cranesbill bed in each colour from left to right: Violet-blue, Pink, Magenta, White](../../../assets/perennials/cranesbill_colours.png)
+
+![Full cranesbill bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/cranesbill_layouts.png)
+
+### Coral bells
+
+A low mound of round, lobed leaves in the chosen colour, with airy sprays of tiny bells on thin stalks. It is evergreen: the leaves darken in winter and stay under the snow.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 2 | 4 | 5 |
+| Height | 12–28 cm | 15–36 cm | 18–42 cm |
+| Price | 30 | 80 | 180 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** early to midsummer. **Colours:** Purple leaf, Lime leaf, Caramel leaf, Red flowers.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Coral bells: small, medium and full bed in spring](../../../assets/perennials/heuchera_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Coral bells: small, medium and full bed in summer](../../../assets/perennials/heuchera_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Coral bells: small, medium and full bed in autumn](../../../assets/perennials/heuchera_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Coral bells: small, medium and full bed in winter](../../../assets/perennials/heuchera_winter.png)
+</TabItem>
+</Tabs>
+
+![Full coral bells bed in each colour from left to right: Purple leaf, Lime leaf, Caramel leaf, Red flowers](../../../assets/perennials/heuchera_colours.png)
+
+![Full coral bells bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/heuchera_layouts.png)
+
+### Astilbe
+
+A mound of finely divided, glossy leaves under feathery plumes of tiny flowers. The plumes dry brown and stand on into winter, while the leaves brown and die back in autumn.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 2 | 3 | 4 |
+| Height | 18–34 cm | 24–45 cm | 30–56 cm |
+| Price | 40 | 100 | 220 |
+| Decor | 1 | 2 | 4 |
+
+**Flowers:** mid to late summer. **Colours:** Pink, White, Red, Lilac.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Astilbe: small, medium and full bed in spring](../../../assets/perennials/astilbe_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Astilbe: small, medium and full bed in summer](../../../assets/perennials/astilbe_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Astilbe: small, medium and full bed in autumn](../../../assets/perennials/astilbe_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Astilbe: small, medium and full bed in winter](../../../assets/perennials/astilbe_winter.png)
+</TabItem>
+</Tabs>
+
+![Full astilbe bed in each colour from left to right: Pink, White, Red, Lilac](../../../assets/perennials/astilbe_colours.png)
+
+![Full astilbe bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/astilbe_layouts.png)
+
+### Ostrich fern
+
+An upright vase of long, arching fronds. The fronds unroll from fiddleheads in late spring, brown and collapse in autumn, and a few brown fertile fronds stand through the winter. It has no flowers and one look.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 1 | 2 | 3 |
+| Height | 45–57 cm | 60–76 cm | 75–95 cm |
+| Price | 40 | 100 | 220 |
+| Decor | 1 | 2 | 4 |
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Ostrich fern: small, medium and full bed in spring](../../../assets/perennials/ostrich_fern_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Ostrich fern: small, medium and full bed in summer](../../../assets/perennials/ostrich_fern_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Ostrich fern: small, medium and full bed in autumn](../../../assets/perennials/ostrich_fern_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Ostrich fern: small, medium and full bed in winter](../../../assets/perennials/ostrich_fern_winter.png)
+</TabItem>
+</Tabs>
+
+![Full ostrich fern bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/ostrich_fern_layouts.png)
+
+### Hosta
+
+A rosette of large heart-shaped leaves on stalks, in the chosen colour, with spikes of lavender bells. It comes up late in spring, turns yellow in autumn and collapses.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 1 | 2 | 3 |
+| Height | 24–53 cm | 32–70 cm | 40–88 cm |
+| Price | 40 | 100 | 220 |
+| Decor | 1 | 2 | 4 |
+
+**Flowers:** mid to late summer. **Colours:** Blue-green, White-edged, Gold, Green.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Hosta: small, medium and full bed in spring](../../../assets/perennials/hosta_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Hosta: small, medium and full bed in summer](../../../assets/perennials/hosta_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Hosta: small, medium and full bed in autumn](../../../assets/perennials/hosta_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Hosta: small, medium and full bed in winter](../../../assets/perennials/hosta_winter.png)
+</TabItem>
+</Tabs>
+
+![Full hosta bed in each colour from left to right: Blue-green, White-edged, Gold, Green](../../../assets/perennials/hosta_colours.png)
+
+![Full hosta bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/hosta_layouts.png)
+
+### Siberian iris
+
+A fan of narrow sword leaves with iris flowers on tall stems. In autumn the leaves turn straw-coloured and stay standing through the winter.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 1 | 2 | 3 |
+| Height | 36–61 cm | 47–80 cm | 55–94 cm |
+| Price | 40 | 100 | 220 |
+| Decor | 1 | 2 | 4 |
+
+**Flowers:** late spring to midsummer. **Colours:** Blue, Violet, White, Yellow.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Siberian iris: small, medium and full bed in spring](../../../assets/perennials/siberian_iris_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Siberian iris: small, medium and full bed in summer](../../../assets/perennials/siberian_iris_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Siberian iris: small, medium and full bed in autumn](../../../assets/perennials/siberian_iris_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Siberian iris: small, medium and full bed in winter](../../../assets/perennials/siberian_iris_winter.png)
+</TabItem>
+</Tabs>
+
+![Full Siberian iris bed in each colour from left to right: Blue, Violet, White, Yellow](../../../assets/perennials/siberian_iris_colours.png)
+
+![Full Siberian iris bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/siberian_iris_layouts.png)
+
+### Peony
+
+A bushy mound of divided leaves with large double flowers; the heavy heads nod. The leaves turn red-brown in autumn.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 1 | 1 | 2 |
+| Height | 36–50 cm | 48–66 cm | 60–82 cm |
+| Price | 60 | 150 | 300 |
+| Decor | 2 | 3 | 5 |
+
+**Flowers:** early to midsummer. **Colours:** Pink, White, Deep red, Coral.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Peony: small, medium and full bed in spring](../../../assets/perennials/peony_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Peony: small, medium and full bed in summer](../../../assets/perennials/peony_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Peony: small, medium and full bed in autumn](../../../assets/perennials/peony_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Peony: small, medium and full bed in winter](../../../assets/perennials/peony_winter.png)
+</TabItem>
+</Tabs>
+
+![Full peony bed in each colour from left to right: Pink, White, Deep red, Coral](../../../assets/perennials/peony_colours.png)
+
+## Bulbs
+
+### Crocus
+
+Thin grassy leaves with a white stripe and goblet flowers close to the ground, the first flowers of spring. The leaves wither in late spring.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 8 | 15 | 25 |
+| Height | 8–10 cm | 8–10 cm | 8–10 cm |
+| Price | 25 | 60 | 140 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** early spring. **Colours:** Purple, White, Yellow, Striped.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Crocus: small, medium and full bed in spring](../../../assets/perennials/crocus_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Crocus: small, medium and full bed in summer](../../../assets/perennials/crocus_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Crocus: small, medium and full bed in autumn](../../../assets/perennials/crocus_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Crocus: small, medium and full bed in winter](../../../assets/perennials/crocus_winter.png)
+</TabItem>
+</Tabs>
+
+![Full crocus bed in each colour from left to right: Purple, White, Yellow, Striped](../../../assets/perennials/crocus_colours.png)
+
+![Full crocus bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/crocus_layouts.png)
+
+### Snake's head fritillary
+
+A few thin grey leaves on slim stems, each with one nodding, chequered bell. It withers by early summer.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 5 | 9 | 15 |
+| Height | 20–26 cm | 20–26 cm | 20–26 cm |
+| Price | 25 | 60 | 140 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** mid to late spring. **Colours:** Chequered purple, White.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Snake's head fritillary: small, medium and full bed in spring](../../../assets/perennials/snakes_head_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Snake's head fritillary: small, medium and full bed in summer](../../../assets/perennials/snakes_head_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Snake's head fritillary: small, medium and full bed in autumn](../../../assets/perennials/snakes_head_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Snake's head fritillary: small, medium and full bed in winter](../../../assets/perennials/snakes_head_winter.png)
+</TabItem>
+</Tabs>
+
+![Full Snake's head fritillary bed in each colour from left to right: Chequered purple, White](../../../assets/perennials/snakes_head_colours.png)
+
+![Full Snake's head fritillary bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/snakes_head_layouts.png)
+
+### Daffodil
+
+Strap-shaped leaves and trumpet flowers with a ring of six petals, nodding a little. The leaves yellow and wither by early summer.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 5 | 9 | 13 |
+| Height | 25–45 cm | 25–45 cm | 25–45 cm |
+| Price | 30 | 80 | 180 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** early to mid-spring. **Colours:** Yellow, White, White with orange cup.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Daffodil: small, medium and full bed in spring](../../../assets/perennials/daffodil_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Daffodil: small, medium and full bed in summer](../../../assets/perennials/daffodil_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Daffodil: small, medium and full bed in autumn](../../../assets/perennials/daffodil_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Daffodil: small, medium and full bed in winter](../../../assets/perennials/daffodil_winter.png)
+</TabItem>
+</Tabs>
+
+![Full daffodil bed in each colour from left to right: Yellow, White, White with orange cup](../../../assets/perennials/daffodil_colours.png)
+
+![Full daffodil bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/daffodil_layouts.png)
+
+### Tulip
+
+Two or three broad grey-green leaves and one cup-shaped flower per stem. The leaves yellow and wither by early summer, and then the bed is bare soil until next spring.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 5 | 9 | 15 |
+| Height | 24–48 cm | 24–48 cm | 24–48 cm |
+| Price | 30 | 80 | 180 |
+| Decor | 1 | 2 | 3 |
+
+**Flowers:** mid to late spring. **Colours:** Red, Yellow, Pink, White, Purple, Orange.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Tulip: small, medium and full bed in spring](../../../assets/perennials/tulip_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Tulip: small, medium and full bed in summer](../../../assets/perennials/tulip_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Tulip: small, medium and full bed in autumn](../../../assets/perennials/tulip_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Tulip: small, medium and full bed in winter](../../../assets/perennials/tulip_winter.png)
+</TabItem>
+</Tabs>
+
+![Full tulip bed in each colour from left to right: Red, Yellow, Pink, White, Purple, Orange](../../../assets/perennials/tulip_colours.png)
+
+![Full tulip bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/tulip_layouts.png)
+
+### Crown imperial
+
+A tall leafy stem with a tuft of leaves on top and a ring of hanging bells under it. It yellows and withers in early summer.
+
+| | Small | Medium | Full |
+| --- | --- | --- | --- |
+| Plants | 1 | 2 | 3 |
+| Height | 75–95 cm | 75–95 cm | 75–95 cm |
+| Price | 50 | 130 | 280 |
+| Decor | 1 | 3 | 4 |
+
+**Flowers:** mid to late spring. **Colours:** Orange, Yellow, Red.
+
+<Tabs syncKey="season">
+<TabItem label="Spring">
+![Crown imperial: small, medium and full bed in spring](../../../assets/perennials/crown_imperial_spring.png)
+</TabItem>
+<TabItem label="Summer">
+![Crown imperial: small, medium and full bed in summer](../../../assets/perennials/crown_imperial_summer.png)
+</TabItem>
+<TabItem label="Autumn">
+![Crown imperial: small, medium and full bed in autumn](../../../assets/perennials/crown_imperial_autumn.png)
+</TabItem>
+<TabItem label="Winter">
+![Crown imperial: small, medium and full bed in winter](../../../assets/perennials/crown_imperial_winter.png)
+</TabItem>
+</Tabs>
+
+![Full crown imperial bed in each colour from left to right: Orange, Yellow, Red](../../../assets/perennials/crown_imperial_colours.png)
+
+![Full crown imperial bed in each layout from left to right: Natural, Rows, Staggered, Ring, Border](../../../assets/perennials/crown_imperial_layouts.png)
